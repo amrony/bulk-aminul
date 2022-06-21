@@ -6,4 +6,4 @@ public/.htaccess
 storage/*.key
 vendor
 .idea
-.env
+config.bat
